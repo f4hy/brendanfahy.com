@@ -1,0 +1,31 @@
+# Brendan Fahy
+
+> AI Lead Engineer for ASKB at Bloomberg, working on agent harnesses and AI infrastructure. PhD in physics (lattice QCD) from Carnegie Mellon University. Based in New York.
+
+## Role and scope
+
+"AI Lead Engineer" is Bloomberg's title for this role. In practice it is a staff-level individual-contributor role: technical lead and architect for ASKB, Bloomberg's flagship conversational agent, from first prototype to production.
+
+- Architecture: owns the API design, core services, and data model behind ASKB, and designed Bloomberg's company-wide LLM tool-calling standard before frontier model APIs offered native function calling.
+- Cross-team influence: wrote "Scaling to Thousands of Tools" (2024), the dynamic tool discovery design that anticipated today's skill selection and progressive disclosure. Worked with infrastructure teams on the tool-deployment servers that sped up Bloomberg's adoption of MCP. Drove these standards across teams Brendan does not manage.
+- Platform: grew the ASKB prototype into an internal managed agents platform that teams across Bloomberg use to build and serve their own agents.
+- Impact: ASKB serves more than 50,000 user queries a day. Most other internal metrics are confidential and cannot be published.
+
+## CV
+
+- [CV (Markdown)](https://www.brendanfahy.com/cv.md): education, experience, and publications as plain text
+- [CV (PDF)](https://www.brendanfahy.com/cv.pdf): the same content as a two-page PDF
+
+## Profiles
+
+- [Homepage](https://www.brendanfahy.com/): papers, articles, and side projects
+- [GitHub](https://github.com/f4hy)
+- [LinkedIn](https://www.linkedin.com/in/brendan-fahy/)
+- [Google Scholar](https://scholar.google.com/citations?user=TXll1UM-cGsC)
+
+## Selected writing
+
+- [Skills over MCP: How Bloomberg Helped Standardize Agent Skills at Scale](https://www.bloomberg.com/company/stories/skills-over-mcp-how-bloomberg-helped-standardize-agent-skills-at-scale/): Tech at Bloomberg, 2026
+- [Earnings25: A Comprehensive 500-Hour Speech Benchmark for Finance](https://arxiv.org/abs/2607.23813): co-author, 2026
+- [Adapting Whisper for Streaming Speech Recognition via Two-Pass Decoding](https://arxiv.org/abs/2506.12154): co-author, Interspeech 2025
+- [Dialogue Act Classification in Group Chats with DAG-LSTMs](https://arxiv.org/abs/1908.01821): co-author, SIGIR 2019 workshop
